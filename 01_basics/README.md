@@ -1,20 +1,30 @@
-# 01 — Python Basics
+# Python Robotics Fundamentals
 
-Foundational Python programs. Each file demonstrates one concept applied
-to a robotics-adjacent problem.
+Python programs built while learning programming from first principles,
+with a focus on calculations used in robotics.
 
-## Files
+This repository is a daily learning log. Each program demonstrates a
+specific concept and applies it to a practical problem.
 
-- **speed_calculator.py** — computes velocity from user-supplied distance and time
-- **battery_percentage.py** — calculates charge remaining as a percentage of capacity
-- **unit_converter.py** — converts metres to centimetres and feet
-- **chocolate_split.py** — demonstrates floor division and modulo for distributing discrete items
+## Structure
 
-## Concepts covered
+### 01_basics
 
-- Variables and assignment
-- Data types: `str`, `int`, `float`
-- Type conversion with `int()` and `float()`
-- User input with `input()`
-- Formatted output with f-strings
-- Arithmetic operators including `//` and `%`
+| Program | Concept | Application |
+|---|---|---|
+| `speed_calculator.py` | Input handling, type conversion, f-strings | Computing velocity from distance and time |
+| `battery_percentage.py` | Arithmetic operators, percentages | Monitoring remaining charge |
+| `unit_converter.py` | Multiple calculations from one input | Converting between metric and imperial units |
+| `chocolate_split.py` | Integer division and modulo | Distributing discrete items across units |
+
+## In progress
+
+- Conditional logic
+- Loops
+- Functions
+- NumPy for matrix operations
+
+---
+
+**Author:** Sneha B Nair
+**Focus:** Robotics and AI Engineering
